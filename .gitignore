@@ -1,0 +1,16 @@
+# Secrets : jamais dans Git, même dans un dépôt privé.
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Exports de données : ils peuvent contenir des données personnelles.
+*.csv
+*.xlsx
+
+# Fichiers créés par les systèmes et les éditeurs.
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,41 @@
+# Formulaire des nouvelles discussions de la catégorie Q&A (modèle de la leçon 5).
+title: '[Leçon N] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Avant de poster : relisez la section « Si quelque chose ne marche pas » de la leçon,
+        et cherchez dans les discussions existantes.
+        **Ne collez jamais** un mot de passe, une clé, un fichier `.env` ni une donnée personnelle.
+  - type: input
+    id: lecon
+    attributes:
+      label: Leçon et étape
+      placeholder: Leçon 4, étape 9
+    validations:
+      required: true
+  - type: textarea
+    id: objectif
+    attributes:
+      label: Ce que j'essaie de faire
+    validations:
+      required: true
+  - type: textarea
+    id: erreur
+    attributes:
+      label: L'erreur exacte
+      description: Copiée en texte depuis le terminal ou la page, pas en photo.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: essais
+    attributes:
+      label: Ce que j'ai essayé
+    validations:
+      required: true
+  - type: textarea
+    id: hypothese
+    attributes:
+      label: Mon hypothèse
+      description: Ce que vous pensez qui ne va pas (facultatif).

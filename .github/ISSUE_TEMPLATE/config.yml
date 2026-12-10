@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Poser une question sur une leçon
+    url: https://github.com/Christian-SAK/learning-data/discussions/categories/q-a
+    about: Les Discussions du dépôt d'exercices, catégorie Q&A. Jamais de mot de passe ni de donnée personnelle.
