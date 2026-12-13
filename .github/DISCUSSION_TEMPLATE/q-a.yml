@@ -1,5 +1,5 @@
-# Formulaire des nouvelles discussions de la catégorie Q&A (modèle de la leçon 5).
-title: '[Leçon N] '
+# Formulaire des nouvelles discussions de la catégorie Q&A (modèle de la leçon « Les bonnes habitudes en équipe »).
+title: '[Nom de la leçon] '
 body:
   - type: markdown
     attributes:
@@ -11,7 +11,7 @@ body:
     id: lecon
     attributes:
       label: Leçon et étape
-      placeholder: Leçon 4, étape 9
+      placeholder: Une tâche de bout en bout sur GitHub, étape 9
     validations:
       required: true
   - type: textarea
