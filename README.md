@@ -2,7 +2,7 @@
 
 Fichiers de départ des exercices du site **Learning Data**
 ([learning-data.datakanu.com](https://learning-data.datakanu.com)), à partir de la
-leçon 4 « Une tâche de bout en bout sur GitHub ».
+leçon « Une tâche de bout en bout sur GitHub ».
 
 C'est un **dépôt modèle** : vous ne travaillez pas ici, mais dans **votre copie**.
 Vous y jouez tous les rôles d'une équipe : écrire la tâche, la faire, la relire,
@@ -25,15 +25,15 @@ la fusionner.
    cd learning-data
    ```
 
-La suite est expliquée pas à pas dans la leçon 4 du site.
+La suite est expliquée pas à pas dans la leçon « Une tâche de bout en bout sur GitHub » du site.
 
 ## Contenu
 
 | Fichier ou dossier | Sert à |
 |---|---|
 | `exercices/` | Vos fichiers d'exercices. Chaque exercice part d'un modèle `modele-*.md`. |
-| `journal/` | Votre point quotidien (leçon 5) : un fichier par jour, copié de `journal/modele.md`. |
-| `notes-equipe.md` | Notes d'une équipe imaginaire, modifiées par un « collègue » simulé (leçon 4). |
+| `journal/` | Votre point quotidien (leçon « Les bonnes habitudes en équipe ») : un fichier par jour, copié de `journal/modele.md`. |
+| `notes-equipe.md` | Notes d'une équipe imaginaire, modifiées par un « collègue » simulé (leçon « Une tâche de bout en bout sur GitHub »). |
 | `RELECTURE.md` | La grille pour relire une pull request. |
 | `.github/ISSUE_TEMPLATE/` | Le modèle d'issue **Exercice**. |
 | `.github/pull_request_template.md` | Le modèle de description des pull requests. |
